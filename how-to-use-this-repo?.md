@@ -1,0 +1,3 @@
+you can use this repo for learning purposes and can make changes according to your desire and if you want me to do it for you  I can do it all bymslef and people will recognize this as your contribution so if you want to contribute you can do by manifestation and chloroform and all the bad habits and butterflies and crocodiles like elephant and all the other r beings. 
+## createissue
+if you spot any bugs or resolved any issue you can just inform me by creating an issue.
